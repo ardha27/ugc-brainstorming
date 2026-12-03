@@ -48,7 +48,7 @@ export default async function handler(req, res) {
     const opencodeResponse = await axios.post(
       'https://opencode.ai/zen/v1/chat/completions',
       {
-        model: 'minimax-m2.5-free',
+        model: 'nemotron-3-super-free',
         messages: [{ role: 'user', content: prompt }],
         max_tokens: 1024,
       },

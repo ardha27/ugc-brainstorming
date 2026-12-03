@@ -33,7 +33,12 @@ WAJIB gunakan field names ini (persis):
 - reasoning: string (kenapa efektif)
 - hookType: "plot-twist" | "misunderstanding" | "before-after" | "reaction"
 
-CONTOH: {"title":"Teman Kaget","concept":"Scene di cafe...","platform":"TikTok","tone":"comedy","duration":"30s","reasoning":"Twist natural","hookType":"plot-twist"}`;
+CONTOH: {"title":"Teman Kaget","concept":"Scene di cafe...","platform":"TikTok","tone":"comedy","duration":"30s","reasoning":"Twist natural","hookType":"plot-twist"}
+
+CONTOH SPESIFIK (untuk referensi kreativitas):
+- Nama: Spa Nusantara
+- Kategori: Tempat Spa
+- Konsep: ASMR uang - suara uang kertas dihitung, mesin penghitung uang, suara emas batangan saling dipukul dekat telinga client yang lagi dipijat. Client Hastings merasa rileks tapi sekaligus excited mendengarkan suara-suara itu. EFEK: konten ASMR yang satisfying + promosi spa elite.
 
 const SCHEMA = {
   type: "json_schema",
@@ -88,7 +93,7 @@ export default async function handler(req, res) {
     const opencodeResponse = await axios.post(
       'https://opencode.ai/zen/v1/chat/completions',
       {
-        model: 'minimax-m2.5-free',
+        model: 'nemotron-3-super-free',
         messages: [
           { role: 'user', content: SYSTEM_PROMPT + '\n\n' + prompt }
         ],
